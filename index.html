@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Una Carta Para Ti 💌</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body {
+      margin: 0; padding: 0;
+      display: flex; flex-direction: column;
+      justify-content: center; align-items: center;
+      min-height: 100vh;
+      background: url('https://i.pinimg.com/originals/28/be/58/28be5838642abc57d75b2c57a756c14a.gif') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .carta-container {
+      background: rgba(255,255,255,0.9);
+      border: 2px solid #6a5acd;
+      border-radius: 18px;
+      padding: 22px 18px;
+      width: 90%;
+      max-width: 420px;
+      text-align: center;
+      box-shadow: 0 6px 20px rgba(72,61,139,0.25);
+      backdrop-filter: blur(4px);
+      position: relative;
+      margin: 20px;
+    }
+
+    h1 {
+      color: #483d8b;
+      font-size: 1.9em;
+      margin-bottom: 14px;
+      text-shadow: 0 1px 8px #fff8;
+    }
+
+    .texto {
+      color: #333;
+      font-size: 1em;
+      line-height: 1.6;
+      text-align: justify;
+      white-space: pre-line;
+      border-right: 2px solid #483d8b;
+      overflow: hidden;
+      margin: 0 auto;
+      width: 100%;
+      max-width: 95%;
+      min-height: 140px;
+      animation: typing 12s steps(90) 1s 1 normal both, blink 1s step-end infinite;
+    }
+
+    @keyframes typing {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    @keyframes blink {
+      50% { border-color: transparent; }
+    }
+
+    .firma {
+      margin-top: 18px;
+      font-size: 1em;
+      color: #483d8b;
+      font-style: italic;
+      text-align: right;
+    }
+
+    .rosa-final {
+      width: 120px;
+      margin: 20px auto 0 auto;
+      display: block;
+      border-radius: 16px;
+      box-shadow: 0 2px 14px rgba(72,61,139,0.25);
+    }
+
+    /* ===== Responsive ajustes ===== */
+    @media (max-width: 480px) {
+      h1 { font-size: 1.6em; }
+      .texto { font-size: 0.95em; line-height: 1.5; }
+      .firma { font-size: 0.9em; }
+      .rosa-final { width: 100px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="carta-container">
+    <h1>Para Ti ❤️</h1>
+    <p class="texto" id="textoCarta">
+      Hola... quería aprovechar este momento para decirte lo especial que eres para mí.
+      Desde que llegaste a mi vida, todo cambió para mejor. 
+      Tu sonrisa, tus palabras y tu forma de ser hacen que mis días sean más bonitos.
+      
+      A veces las palabras no alcanzan para expresar lo que siento, pero quiero que sepas 
+      que cada pensamiento mío termina en ti.
+      
+      Gracias por existir, por ser tú, por hacerme sentir cosas tan lindas.
+      Eres mi razón de sonreír cada día 💖
+    </p>
+    <p class="firma">Con todo mi cariño,<br>Frank</p>
+    <img class="rosa-final" src="https://i.pinimg.com/originals/af/e0/00/afe00028751cb2455e55000156560fe9.gif" alt="Rosa">
+  </div>
+
+  <audio id="music" loop autoplay>
+    <source src="WINTER BEAR - Taehyung (FMV) Sub español; Lyrics.mp3" type="audio/mpeg">
+  </audio>
+
+</body>
+</html>
